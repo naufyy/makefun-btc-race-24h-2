@@ -56,11 +56,11 @@ MIN_NOTIONAL = 100000000
 # --- dip ladder (grind): buy the dip in slices, exit fast ---
 L = 60             # bars of history behind the rolling high
 X = 100            # first tier arms at a 100 bps drop from that high
-STEP = 5           # each deeper tier needs 5 more bps of drop
+STEP = 10           # each deeper tier needs 10 more bps of drop
 TIERS = 8          # tiers considered before the ladder stops adding
 SLICE = 200        # USDC per ladder slice
 MAX_SLICES = 5     # at most 5 slices, so at most $1,000 of position
-TP_BPS = 120       # take profit on a ladder round
+TP_BPS = 150      # take profit on a ladder round
 SL_BPS = 60        # stop loss on a ladder round
 HOLD = 45          # max bars a ladder position is held
 EXIT_CHUNKS = 2    # slices sold per bar while exiting a big position
@@ -73,7 +73,7 @@ SELL_SLIP = 300    # max slippage on sells: exits must fill
 DUST = True        # keep a dust remainder to save a round trip
 MAX_IMPACT_BPS = 12  # skip a ladder buy whose own impact is above this
 LOSS_BUDGET = 6    # USDC of realized ladder losses tolerated, then stop
-LOCK_L = 3.0       # USDC: bank the grind at this adjusted PnL, switch to RIDE
+LOCK_L = 8.0       # USDC: bank the grind at this adjusted PnL, switch to RIDE
 
 # --- trend sleeve (ride): one staged breakout, trailed, never capped ---
 SLEEVE_LB = 60          # thrust lookback in bars
