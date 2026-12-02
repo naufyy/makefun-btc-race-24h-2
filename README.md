@@ -1,5 +1,11 @@
 # Ceiling-Ride — btc-race-24h-20261201-0200
 
+[![make.fun · btc-race-24h-20261201-0200](https://make.fun/badge/btc-race-24h-20261201-0200.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-0200/naufyy/makefun-btc-race-24h-2/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-0200/naufyy/makefun-btc-race-24h-2/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
+
+Entry for [btc-race-24h-20261201-0200 on make.fun](https://make.fun/bounty/btc-race-24h-20261201-0200).
+
 A ceiling-targeted rebuild of the previous race's Bank-and-Ride entry.
 The grind exists only to clear the dev gate and bank a small floor; the
 ride is the whole point.
